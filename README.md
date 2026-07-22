@@ -41,6 +41,8 @@ You need an API key from Azure OpenAI. Create a `.env` file in the project folde
 ```
 AZURE_OPENAI_API_KEY=your_key_here
 AZURE_OPENAI_ENDPOINT=your_endpoint_here
+DEPLOYMENT_NAME=your-deployment-name
+API_VERSION=your-api-version
 ```
 
 ### 4. Run the application
