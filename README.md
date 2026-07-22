@@ -25,7 +25,7 @@ You need Python on your computer. Download it from [python.org](https://www.pyth
 Open a terminal and go to the project folder:
 
 ```bash
-cd /Users/arielnana/Downloads/projects/multimodal_ai_assistant
+cd path_to_project_folder/
 ```
 
 Then install the required libraries:
