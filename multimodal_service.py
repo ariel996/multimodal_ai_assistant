@@ -14,7 +14,7 @@ class MultimodalService:
         self.client = AzureOpenAI(
             api_key=AZURE_OPENAI_API_KEY,
             api_version=API_VERSION,
-            endpoint=AZURE_OPENAI_ENDPOINT,
+            azure_endpoint=AZURE_OPENAI_ENDPOINT,
         )
         self.deployment_name = DEPLOYMENT_NAME
     
