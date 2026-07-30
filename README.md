@@ -18,7 +18,7 @@ The AI uses a powerful model called GPT-4 from OpenAI.
 
 ### 1. Install Python
 
-You need Python on your computer. Download it from [python.org](https://www.python.org/)
+You need Python on your computer.
 
 ### 2. Install the libraries
 
@@ -53,7 +53,7 @@ Start the application with this command:
 uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-You should see a message like "Server started on http://127.0.0.1:8000"
+You will see a message like "Server started on http://127.0.0.1:8000"
 
 ### 5. Test the API
 
